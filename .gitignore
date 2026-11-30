@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / tooling
+.idea/
+.vscode/
+.claude/
+graphify-out/
+
+# Secrets
+.env
